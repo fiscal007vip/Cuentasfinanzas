@@ -1,0 +1,85 @@
+{
+    "lote":  5,
+    "articulos":  [
+                      {
+                          "lote":  5,
+                          "titulo":  "Historial crediticio",
+                          "slug":  "historial-crediticio",
+                          "ruta":  "articulos/historial-crediticio.html",
+                          "palabras_aprox":  6652,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  5,
+                          "titulo":  "CIRBE e informes",
+                          "slug":  "cirbe-informes",
+                          "ruta":  "articulos/cirbe-informes.html",
+                          "palabras_aprox":  6715,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  5,
+                          "titulo":  "Scoring crediticio",
+                          "slug":  "scoring-crediticio",
+                          "ruta":  "articulos/scoring-crediticio.html",
+                          "palabras_aprox":  6679,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  5,
+                          "titulo":  "Protección de identidad financiera",
+                          "slug":  "proteccion-identidad-financiera",
+                          "ruta":  "articulos/proteccion-identidad-financiera.html",
+                          "palabras_aprox":  6768,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  5,
+                          "titulo":  "Cómo actuar ante un impago",
+                          "slug":  "como-actuar-impago",
+                          "ruta":  "articulos/como-actuar-impago.html",
+                          "palabras_aprox":  6828,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  5,
+                          "titulo":  "Pago mínimo de tarjeta",
+                          "slug":  "pago-minimo-tarjeta",
+                          "ruta":  "articulos/pago-minimo-tarjeta.html",
+                          "palabras_aprox":  6824,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  5,
+                          "titulo":  "Límite de crédito de la tarjeta",
+                          "slug":  "limite-credito-tarjeta",
+                          "ruta":  "articulos/limite-credito-tarjeta.html",
+                          "palabras_aprox":  6931,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  5,
+                          "titulo":  "Anticipo de efectivo con tarjeta",
+                          "slug":  "anticipo-efectivo-tarjeta",
+                          "ruta":  "articulos/anticipo-efectivo-tarjeta.html",
+                          "palabras_aprox":  6700,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  5,
+                          "titulo":  "Intereses de tarjeta",
+                          "slug":  "intereses-tarjeta",
+                          "ruta":  "articulos/intereses-tarjeta.html",
+                          "palabras_aprox":  6724,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  5,
+                          "titulo":  "Preaprobación de crédito",
+                          "slug":  "preaprobacion-credito",
+                          "ruta":  "articulos/preaprobacion-credito.html",
+                          "palabras_aprox":  6647,
+                          "estado":  "completado"
+                      }
+                  ]
+}

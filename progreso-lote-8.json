@@ -1,0 +1,85 @@
+{
+    "lote": 8,
+    "articulos": [
+        {
+            "lote": 8,
+            "slug": "alquiler-vivienda",
+            "estado": "completado",
+            "palabras_aprox": 5323,
+            "ruta": "articulos/alquiler-vivienda.html",
+            "titulo": "Alquiler de vivienda"
+        },
+        {
+            "lote": 8,
+            "slug": "deposito-alquiler",
+            "estado": "completado",
+            "palabras_aprox": 5469,
+            "ruta": "articulos/deposito-alquiler.html",
+            "titulo": "Dep?sito o fianza de alquiler"
+        },
+        {
+            "lote": 8,
+            "slug": "comunidad-propietarios",
+            "estado": "completado",
+            "palabras_aprox": 5350,
+            "ruta": "articulos/comunidad-propietarios.html",
+            "titulo": "Comunidad de propietarios"
+        },
+        {
+            "lote": 8,
+            "slug": "gastos-compraventa",
+            "estado": "completado",
+            "palabras_aprox": 5344,
+            "ruta": "articulos/gastos-compraventa.html",
+            "titulo": "Gastos de compraventa de vivienda"
+        },
+        {
+            "lote": 8,
+            "slug": "impuestos-vivienda",
+            "estado": "completado",
+            "palabras_aprox": 5389,
+            "ruta": "articulos/impuestos-vivienda.html",
+            "titulo": "Impuestos asociados a una vivienda"
+        },
+        {
+            "lote": 8,
+            "slug": "tasacion-vivienda",
+            "estado": "completado",
+            "palabras_aprox": 5332,
+            "ruta": "articulos/tasacion-vivienda.html",
+            "titulo": "Tasaci?n"
+        },
+        {
+            "lote": 8,
+            "slug": "notaria-compraventa",
+            "estado": "completado",
+            "palabras_aprox": 5327,
+            "ruta": "articulos/notaria-compraventa.html",
+            "titulo": "Notar?a"
+        },
+        {
+            "lote": 8,
+            "slug": "registro-propiedad",
+            "estado": "completado",
+            "palabras_aprox": 5309,
+            "ruta": "articulos/registro-propiedad.html",
+            "titulo": "Registro de la Propiedad"
+        },
+        {
+            "lote": 8,
+            "slug": "compraventa-vivienda",
+            "estado": "completado",
+            "palabras_aprox": 5410,
+            "ruta": "articulos/compraventa-vivienda.html",
+            "titulo": "Compraventa de vivienda"
+        },
+        {
+            "lote": 8,
+            "slug": "reforma-presupuesto",
+            "estado": "completado",
+            "palabras_aprox": 5322,
+            "ruta": "articulos/reforma-presupuesto.html",
+            "titulo": "Presupuesto para reformar una vivienda"
+        }
+    ]
+}

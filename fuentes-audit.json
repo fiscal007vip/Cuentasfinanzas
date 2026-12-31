@@ -1,0 +1,24 @@
+{
+  "estado": "en-verificacion",
+  "fuentes_verificadas_http": [
+    "https://clientebancario.bde.es/pcb/es/",
+    "https://europa.eu/youreurope/citizens/consumer/finance/credit/index_es.htm",
+    "https://europa.eu/youreurope/citizens/financial/consumers/payment-accounts/index_es.htm",
+    "https://sede.agenciatributaria.gob.es/",
+    "https://www.aepd.es/",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2012-731",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2014-9107",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2018-116",
+    "https://www.cnmv.es/portal/home.aspx",
+    "https://www.fgd.es/es/",
+    "https://www.finanzasparatodos.es/",
+    "https://www.mjusticia.gob.es/",
+    "https://www.sepblac.es/"
+  ],
+  "pendientes_de_verificacion_visual": [
+    "Vínculos CNMV que responden con 403 a comprobación automatizada.",
+    "Vínculos específicos del Banco de España sustituidos por su portal general.",
+    "Fechas de vigencia, comisiones, tipos y límites de cada entidad."
+  ],
+  "nota": "Los ejemplos numéricos son hipotéticos y no representan ofertas reales."
+}

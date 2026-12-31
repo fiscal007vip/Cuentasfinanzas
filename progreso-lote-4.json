@@ -1,0 +1,85 @@
+{
+  "lote": 4,
+  "articulos": [
+    {
+      "lote": 4,
+      "titulo": "Fondo de emergencia anual",
+      "slug": "fondo-emergencia-anual",
+      "ruta": "articulos/fondo-emergencia-anual.html",
+      "palabras_aprox": 4413,
+      "estado": "completado"
+    },
+    {
+      "lote": 4,
+      "titulo": "Presupuesto base cero",
+      "slug": "presupuesto-base-cero",
+      "ruta": "articulos/presupuesto-base-cero.html",
+      "palabras_aprox": 4316,
+      "estado": "completado"
+    },
+    {
+      "lote": 4,
+      "titulo": "Método de sobres",
+      "slug": "metodo-sobres",
+      "ruta": "articulos/metodo-sobres.html",
+      "palabras_aprox": 4307,
+      "estado": "completado"
+    },
+    {
+      "lote": 4,
+      "titulo": "Ahorro progresivo",
+      "slug": "ahorro-progresivo",
+      "ruta": "articulos/ahorro-progresivo.html",
+      "palabras_aprox": 4338,
+      "estado": "completado"
+    },
+    {
+      "lote": 4,
+      "titulo": "Gastos hormiga",
+      "slug": "gastos-hormiga",
+      "ruta": "articulos/gastos-hormiga.html",
+      "palabras_aprox": 4226,
+      "estado": "completado"
+    },
+    {
+      "lote": 4,
+      "titulo": "Revisión de suscripciones",
+      "slug": "suscripciones-revisar",
+      "ruta": "articulos/suscripciones-revisar.html",
+      "palabras_aprox": 4427,
+      "estado": "completado"
+    },
+    {
+      "lote": 4,
+      "titulo": "Presupuesto para el supermercado",
+      "slug": "presupuesto-supermercado",
+      "ruta": "articulos/presupuesto-supermercado.html",
+      "palabras_aprox": 4275,
+      "estado": "completado"
+    },
+    {
+      "lote": 4,
+      "titulo": "Ahorro en transporte",
+      "slug": "ahorro-transporte",
+      "ruta": "articulos/ahorro-transporte.html",
+      "palabras_aprox": 4368,
+      "estado": "completado"
+    },
+    {
+      "lote": 4,
+      "titulo": "Gastos de vivienda",
+      "slug": "gastos-vivienda",
+      "ruta": "articulos/gastos-vivienda.html",
+      "palabras_aprox": 4322,
+      "estado": "completado"
+    },
+    {
+      "lote": 4,
+      "titulo": "Metas de ahorro",
+      "slug": "metas-ahorro",
+      "ruta": "articulos/metas-ahorro.html",
+      "palabras_aprox": 4241,
+      "estado": "completado"
+    }
+  ]
+}

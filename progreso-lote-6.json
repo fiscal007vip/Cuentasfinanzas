@@ -1,0 +1,85 @@
+{
+  "lote": 6,
+  "articulos": [
+    {
+      "lote": 6,
+      "titulo": "Cuenta nómina",
+      "slug": "cuenta-nomina",
+      "ruta": "articulos/cuenta-nomina.html",
+      "palabras_aprox": 3079,
+      "estado": "completado"
+    },
+    {
+      "lote": 6,
+      "titulo": "Cuenta conjunta",
+      "slug": "cuenta-conjunta",
+      "ruta": "articulos/cuenta-conjunta.html",
+      "palabras_aprox": 3071,
+      "estado": "completado"
+    },
+    {
+      "lote": 6,
+      "titulo": "Cuenta para menores",
+      "slug": "cuenta-menores",
+      "ruta": "articulos/cuenta-menores.html",
+      "palabras_aprox": 3091,
+      "estado": "completado"
+    },
+    {
+      "lote": 6,
+      "titulo": "Cuenta básica bancaria",
+      "slug": "cuenta-basica-bancaria",
+      "ruta": "articulos/cuenta-basica-bancaria.html",
+      "palabras_aprox": 3090,
+      "estado": "completado"
+    },
+    {
+      "lote": 6,
+      "titulo": "Neobancos",
+      "slug": "neobancos",
+      "ruta": "articulos/neobancos.html",
+      "palabras_aprox": 3049,
+      "estado": "completado"
+    },
+    {
+      "lote": 6,
+      "titulo": "Fintech y finanzas digitales",
+      "slug": "fintech-finanzas",
+      "ruta": "articulos/fintech-finanzas.html",
+      "palabras_aprox": 3125,
+      "estado": "completado"
+    },
+    {
+      "lote": 6,
+      "titulo": "IBAN: número de cuenta",
+      "slug": "iban-numero-cuenta",
+      "ruta": "articulos/iban-numero-cuenta.html",
+      "palabras_aprox": 3139,
+      "estado": "completado"
+    },
+    {
+      "lote": 6,
+      "titulo": "Transferencias SEPA",
+      "slug": "transferencias-sepa",
+      "ruta": "articulos/transferencias-sepa.html",
+      "palabras_aprox": 3063,
+      "estado": "completado"
+    },
+    {
+      "lote": 6,
+      "titulo": "Uso del efectivo",
+      "slug": "uso-efectivo",
+      "ruta": "articulos/uso-efectivo.html",
+      "palabras_aprox": 3092,
+      "estado": "completado"
+    },
+    {
+      "lote": 6,
+      "titulo": "Conciliación bancaria",
+      "slug": "conciliacion-bancaria",
+      "ruta": "articulos/conciliacion-bancaria.html",
+      "palabras_aprox": 3058,
+      "estado": "completado"
+    }
+  ]
+}

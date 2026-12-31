@@ -1,0 +1,85 @@
+{
+  "lote": 1,
+  "articulos": [
+    {
+      "lote": 1,
+      "titulo": "Cuentas sin comisiones",
+      "slug": "cuentas-sin-comisiones",
+      "ruta": "articulos/cuentas-sin-comisiones.html",
+      "palabras_aprox": 3329,
+      "estado": "completado"
+    },
+    {
+      "lote": 1,
+      "titulo": "Cuenta remunerada",
+      "slug": "cuenta-remunerada",
+      "ruta": "articulos/cuenta-remunerada.html",
+      "palabras_aprox": 3294,
+      "estado": "completado"
+    },
+    {
+      "lote": 1,
+      "titulo": "Tarjeta de crédito vs débito",
+      "slug": "tarjeta-credito-vs-debito",
+      "ruta": "articulos/tarjeta-credito-vs-debito.html",
+      "palabras_aprox": 3448,
+      "estado": "completado"
+    },
+    {
+      "lote": 1,
+      "titulo": "Fondo de emergencia",
+      "slug": "fondo-emergencia",
+      "ruta": "articulos/fondo-emergencia.html",
+      "palabras_aprox": 3318,
+      "estado": "completado"
+    },
+    {
+      "lote": 1,
+      "titulo": "Presupuesto 50/30/20",
+      "slug": "presupuesto-50-30-20",
+      "ruta": "articulos/presupuesto-50-30-20.html",
+      "palabras_aprox": 3382,
+      "estado": "completado"
+    },
+    {
+      "lote": 1,
+      "titulo": "Interés compuesto",
+      "slug": "interes-compuesto",
+      "ruta": "articulos/interes-compuesto.html",
+      "palabras_aprox": 3340,
+      "estado": "completado"
+    },
+    {
+      "lote": 1,
+      "titulo": "Comisiones bancarias",
+      "slug": "comisiones-banca",
+      "ruta": "articulos/comisiones-banca.html",
+      "palabras_aprox": 3288,
+      "estado": "completado"
+    },
+    {
+      "lote": 1,
+      "titulo": "Transferencias",
+      "slug": "transferencias",
+      "ruta": "articulos/transferencias.html",
+      "palabras_aprox": 3275,
+      "estado": "completado"
+    },
+    {
+      "lote": 1,
+      "titulo": "Crédito responsable",
+      "slug": "credito-responsable",
+      "ruta": "articulos/credito-responsable.html",
+      "palabras_aprox": 3326,
+      "estado": "completado"
+    },
+    {
+      "lote": 1,
+      "titulo": "Ahorro fiscal",
+      "slug": "ahorro-fiscal",
+      "ruta": "articulos/ahorro-fiscal.html",
+      "palabras_aprox": 3303,
+      "estado": "completado"
+    }
+  ]
+}

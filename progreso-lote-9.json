@@ -1,0 +1,85 @@
+{
+  "lote": 9,
+  "articulos": [
+    {
+      "lote": 9,
+      "titulo": "Declaración de la renta",
+      "slug": "declaracion-renta",
+      "ruta": "articulos/declaracion-renta.html",
+      "palabras_aprox": 3284,
+      "estado": "completado"
+    },
+    {
+      "lote": 9,
+      "titulo": "Retenciones del IRPF",
+      "slug": "retenciones-irpf",
+      "ruta": "articulos/retenciones-irpf.html",
+      "palabras_aprox": 3309,
+      "estado": "completado"
+    },
+    {
+      "lote": 9,
+      "titulo": "Deducciones fiscales",
+      "slug": "deducciones-fiscales",
+      "ruta": "articulos/deducciones-fiscales.html",
+      "palabras_aprox": 3207,
+      "estado": "completado"
+    },
+    {
+      "lote": 9,
+      "titulo": "Ganancias patrimoniales",
+      "slug": "ganancias-patrimoniales",
+      "ruta": "articulos/ganancias-patrimoniales.html",
+      "palabras_aprox": 3161,
+      "estado": "completado"
+    },
+    {
+      "lote": 9,
+      "titulo": "Plan de pensiones fiscalidad",
+      "slug": "plan-pensiones-fiscalidad",
+      "ruta": "articulos/plan-pensiones-fiscalidad.html",
+      "palabras_aprox": 3217,
+      "estado": "completado"
+    },
+    {
+      "lote": 9,
+      "titulo": "Vehículo eléctrico fiscalidad",
+      "slug": "vehiculo-electrico-fiscalidad",
+      "ruta": "articulos/vehiculo-electrico-fiscalidad.html",
+      "palabras_aprox": 3163,
+      "estado": "completado"
+    },
+    {
+      "lote": 9,
+      "titulo": "Declaración de criptomonedas",
+      "slug": "declaracion-criptomonedas",
+      "ruta": "articulos/declaracion-criptomonedas.html",
+      "palabras_aprox": 3204,
+      "estado": "completado"
+    },
+    {
+      "lote": 9,
+      "titulo": "Plusvalía municipal",
+      "slug": "plusvalia-municipal",
+      "ruta": "articulos/plusvalia-municipal.html",
+      "palabras_aprox": 3294,
+      "estado": "completado"
+    },
+    {
+      "lote": 9,
+      "titulo": "Sucesiones y donaciones",
+      "slug": "sucesiones-donaciones",
+      "ruta": "articulos/sucesiones-donaciones.html",
+      "palabras_aprox": 3186,
+      "estado": "completado"
+    },
+    {
+      "lote": 9,
+      "titulo": "Renta de extranjeros",
+      "slug": "renta-extranjeros",
+      "ruta": "articulos/renta-extranjeros.html",
+      "palabras_aprox": 3237,
+      "estado": "completado"
+    }
+  ]
+}

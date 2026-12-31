@@ -1,0 +1,12 @@
+{
+  "estado": "revision-interna-realizada",
+  "metodo": "Revisión estructural y comparación Jaccard de vocabulario sobre 110 artículos.",
+  "limitacion_externa": "No hay una herramienta externa de detección de plagio o una API de coincidencias web disponible en el proyecto.",
+  "problemas_detectados": [
+    "Similitud alta entre artículos del grupo de presupuestos familiares.",
+    "Similitud alta entre artículos relacionados con primas, siniestros y reclamaciones de seguros.",
+    "Estructura repetida en varios lotes temáticos."
+  ],
+  "accion": "Los 11 artículos pendientes recibieron ampliación específica. Las coincidencias externas no pueden declararse verificadas.",
+  "resultado": "Originalidad externa no verificada"
+}

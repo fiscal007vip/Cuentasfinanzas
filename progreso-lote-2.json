@@ -1,0 +1,85 @@
+{
+  "lote": 2,
+  "articulos": [
+    {
+      "lote": 2,
+      "titulo": "Hipoteca para comprar vivienda",
+      "slug": "hipoteca-comprar-vivienda",
+      "ruta": "articulos/hipoteca-comprar-vivienda.html",
+      "palabras_aprox": 4726,
+      "estado": "completado"
+    },
+    {
+      "lote": 2,
+      "titulo": "Euríbor y hipoteca",
+      "slug": "euribor-hipoteca",
+      "ruta": "articulos/euribor-hipoteca.html",
+      "palabras_aprox": 4779,
+      "estado": "completado"
+    },
+    {
+      "lote": 2,
+      "titulo": "TIN y TAE en una hipoteca",
+      "slug": "tin-tae-hipoteca",
+      "ruta": "articulos/tin-tae-hipoteca.html",
+      "palabras_aprox": 4739,
+      "estado": "completado"
+    },
+    {
+      "lote": 2,
+      "titulo": "Préstamo personal",
+      "slug": "prestamo-personal",
+      "ruta": "articulos/prestamo-personal.html",
+      "palabras_aprox": 4743,
+      "estado": "completado"
+    },
+    {
+      "lote": 2,
+      "titulo": "Amortización de hipoteca",
+      "slug": "amortizacion-hipoteca",
+      "ruta": "articulos/amortizacion-hipoteca.html",
+      "palabras_aprox": 4734,
+      "estado": "completado"
+    },
+    {
+      "lote": 2,
+      "titulo": "Tarjeta revolving",
+      "slug": "tarjeta-revolving",
+      "ruta": "articulos/tarjeta-revolving.html",
+      "palabras_aprox": 4764,
+      "estado": "completado"
+    },
+    {
+      "lote": 2,
+      "titulo": "Reunificación de deudas",
+      "slug": "reunificacion-deudas",
+      "ruta": "articulos/reunificacion-deudas.html",
+      "palabras_aprox": 4706,
+      "estado": "completado"
+    },
+    {
+      "lote": 2,
+      "titulo": "Aval de préstamo",
+      "slug": "aval-prestamo",
+      "ruta": "articulos/aval-prestamo.html",
+      "palabras_aprox": 4646,
+      "estado": "completado"
+    },
+    {
+      "lote": 2,
+      "titulo": "Leasing de financiación",
+      "slug": "leasing-financiacion",
+      "ruta": "articulos/leasing-financiacion.html",
+      "palabras_aprox": 4678,
+      "estado": "completado"
+    },
+    {
+      "lote": 2,
+      "titulo": "Micropréstamos y custodia",
+      "slug": "microprestamos-custodia",
+      "ruta": "articulos/microprestamos-custodia.html",
+      "palabras_aprox": 4747,
+      "estado": "completado"
+    }
+  ]
+}

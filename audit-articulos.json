@@ -1,0 +1,662 @@
+[
+    {
+        "file":  "acciones-principiantes.html",
+        "title":  "Acciones para principiantes: guía completa | Finanzas al Día",
+        "description":  "Comprar una acción significa adquirir una parte del capital de una sociedad cotizada. La titularidad ofrece participación en la empresa, pero el valor pued",
+        "words":  3163
+    },
+    {
+        "file":  "ahorro-fiscal.html",
+        "title":  "Ahorro fiscal | Finanzas al Día",
+        "description":  "Principios generales de ahorro fiscal, diferencias entre tributar y eludir impuestos y ejemplos ilustrativos.",
+        "words":  3061
+    },
+    {
+        "file":  "ahorro-progresivo.html",
+        "title":  "Ahorro progresivo | Finanzas al Día",
+        "description":  "Aprende a aumentar el ahorro de forma gradual y sostenible sin comprometer tus gastos esenciales.",
+        "words":  4215
+    },
+    {
+        "file":  "ahorro-transporte.html",
+        "title":  "Ahorro en transporte | Finanzas al Día",
+        "description":  "Compara opciones de desplazamiento y reduce el coste real de transporte sin olvidar tiempo y seguridad.",
+        "words":  4243
+    },
+    {
+        "file":  "alquiler-vivienda.html",
+        "title":  "Alquiler de vivienda | Finanzas al Día",
+        "description":  "Gu\u0026#237;a completa sobre alquiler de vivienda en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "words":  5234
+    },
+    {
+        "file":  "amortizacion-hipoteca.html",
+        "title":  "Amortización de hipoteca | Finanzas al Día",
+        "description":  "Guía práctica sobre amortización de hipoteca: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "words":  4589
+    },
+    {
+        "file":  "anticipo-efectivo-tarjeta.html",
+        "title":  "Anticipo de efectivo con tarjeta | Finanzas al Día",
+        "description":  "Guía completa sobre anticipo de efectivo: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "words":  6575
+    },
+    {
+        "file":  "aval-prestamo.html",
+        "title":  "Aval de préstamo | Finanzas al Día",
+        "description":  "Guía práctica sobre aval de préstamo: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "words":  4501
+    },
+    {
+        "file":  "bonos-principiantes.html",
+        "title":  "Bonos para principiantes: guía completa | Finanzas al Día",
+        "description":  "Un bono es un instrumento de deuda emitido por un Estado o una empresa. El inversor presta dinero y recibe devolución y pagos según el contrato, sujeto al ",
+        "words":  3155
+    },
+    {
+        "file":  "cirbe-informes.html",
+        "title":  "CIRBE e informes | Finanzas al Día",
+        "description":  "Guía completa sobre informes CIRBE: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "words":  6594
+    },
+    {
+        "file":  "comisiones-banca.html",
+        "title":  "Comisiones bancarias | Finanzas al Día",
+        "description":  "Cómo identificar comisiones bancarias, comprobar el contrato y reclamar posibles cargos.",
+        "words":  3050
+    },
+    {
+        "file":  "como-actuar-impago.html",
+        "title":  "Cómo actuar ante un impago | Finanzas al Día",
+        "description":  "Guía completa sobre actuación ante impagos: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "words":  6703
+    },
+    {
+        "file":  "comparador-seguros.html",
+        "title":  "Comparador de seguros: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre comparador de seguros: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "words":  3422
+    },
+    {
+        "file":  "compraventa-vivienda.html",
+        "title":  "Compraventa de vivienda | Finanzas al Día",
+        "description":  "Gu\u0026#237;a completa sobre compraventa de vivienda en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "words":  5314
+    },
+    {
+        "file":  "comunidad-propietarios.html",
+        "title":  "Comunidad de propietarios | Finanzas al Día",
+        "description":  "Gu\u0026#237;a completa sobre comunidad de propietarios en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "words":  5256
+    },
+    {
+        "file":  "conciliacion-bancaria.html",
+        "title":  "Conciliación bancaria | Finanzas al Día",
+        "description":  "Cómo conciliar extractos con contabilidad o presupuesto personal, localizar diferencias y conservar evidencia.",
+        "words":  3273
+    },
+    {
+        "file":  "credito-responsable.html",
+        "title":  "Crédito responsable | Finanzas al Día",
+        "description":  "Cómo evaluar cuota, TAE, plazo y capacidad de pago antes de contratar un crédito.",
+        "words":  3060
+    },
+    {
+        "file":  "criptomonedas-riesgos.html",
+        "title":  "Criptomonedas y riesgos | Finanzas al Día",
+        "description":  "Las criptomonedas son activos digitales negociados en mercados globales con funcionamiento casi continuo. Su precio puede variar con rapidez y su funcionam",
+        "words":  3055
+    },
+    {
+        "file":  "crowdfunding-inversion.html",
+        "title":  "Crowdfunding de inversión | Finanzas al Día",
+        "description":  "El crowdfunding reúne a muchos inversores para financiar empresas o proyectos mediante préstamos, acciones o estructuras inmobiliarias. No equivale a un de",
+        "words":  3008
+    },
+    {
+        "file":  "cuenta-basica-bancaria.html",
+        "title":  "Cuenta básica bancaria | Finanzas al Día",
+        "description":  "Cómo solicitar una cuenta básica, qué servicios debe incluir y cuándo se puede denegar o cancelar.",
+        "words":  3249
+    },
+    {
+        "file":  "cuenta-conjunta.html",
+        "title":  "Cuenta conjunta | Finanzas al Día",
+        "description":  "Cómo funciona una cuenta conjunta, qué responsabilidades asumen los titulares y qué reglas conviene acordar.",
+        "words":  3206
+    },
+    {
+        "file":  "cuenta-menores.html",
+        "title":  "Cuenta para menores | Finanzas al Día",
+        "description":  "Guía sobre cuentas para menores: representación legal, límites, tarjetas, ahorro y protección de las familias.",
+        "words":  3192
+    },
+    {
+        "file":  "cuenta-nomina.html",
+        "title":  "Cuenta nómina | Finanzas al Día",
+        "description":  "Qué incluye una cuenta nómina, qué requisitos hay que cumplir y cómo comprobar ingresos, comisiones y beneficios.",
+        "words":  3173
+    },
+    {
+        "file":  "cuenta-remunerada.html",
+        "title":  "Cuenta remunerada | Finanzas al Día",
+        "description":  "Guía práctica para entender una cuenta remunerada, el cálculo del interés, impuestos y riesgos.",
+        "words":  3051
+    },
+    {
+        "file":  "cuentas-sin-comisiones.html",
+        "title":  "Cuentas sin comisiones | Finanzas al Día",
+        "description":  "Cómo comparar cuentas bancarias sin comisiones, revisar la letra pequeña y calcular el coste real.",
+        "words":  3086
+    },
+    {
+        "file":  "dca-ahorro.html",
+        "title":  "Compra periódica y ahorro: guía completa | Finanzas al Día",
+        "description":  "La compra periódica, conocida como DCA, consiste en invertir una cantidad fija a intervalos regulares. Reduce la necesidad de acertar el momento, aunque no",
+        "words":  3180
+    },
+    {
+        "file":  "declaracion-criptomonedas.html",
+        "title":  "Declaración de criptomonedas | Finanzas al Día",
+        "description":  "Qué operaciones deben controlarse, cómo documentarlas y cuándo declarar criptomonedas en España.",
+        "words":  3091
+    },
+    {
+        "file":  "declaracion-renta.html",
+        "title":  "Declaración de la renta | Finanzas al Día",
+        "description":  "Guía completa para preparar, presentar y revisar la declaración de la renta en España sin omisiones.",
+        "words":  3172
+    },
+    {
+        "file":  "deducciones-fiscales.html",
+        "title":  "Deducciones fiscales | Finanzas al Día",
+        "description":  "Guía práctica para distinguir deducciones, reducciones y bonificaciones y comprobar las opciones aplicables.",
+        "words":  3098
+    },
+    {
+        "file":  "deposito-alquiler.html",
+        "title":  "Dep\u0026#243;sito de alquiler | Finanzas al Día",
+        "description":  "Gu\u0026#237;a completa sobre dep\u0026#243;sito de alquiler en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "words":  5376
+    },
+    {
+        "file":  "deposito-plazo-fijo.html",
+        "title":  "Depósito a plazo fijo: guía completa | Finanzas al Día",
+        "description":  "Un depósito a plazo fijo permite saber de antemano el tipo que se aplicará durante un periodo determinado, a cambio de mantener inmovilizado el capital y a",
+        "words":  3251
+    },
+    {
+        "file":  "desempleo-ahorro.html",
+        "title":  "Desempleo: guía completa 2026 | Finanzas al Día",
+        "description":  "Prepara un plan financiero para una p\u0026#233;rdida de empleo: calcula la reserva necesaria, prioriza gastos y solicita prestaciones sin retrasos.",
+        "words":  5308
+    },
+    {
+        "file":  "diversificacion-cartera.html",
+        "title":  "Diversificación de cartera: guía completa | Finanzas al Día",
+        "description":  "Diversificar consiste en repartir el patrimonio entre activos y factores poco correlacionados para que una decisión o mercado no determine por completo el ",
+        "words":  3146
+    },
+    {
+        "file":  "dividendos-rentabilidad.html",
+        "title":  "Dividendos y rentabilidad | Finanzas al Día",
+        "description":  "El dividendo es una distribución acordada por una sociedad. Para valorar una acción hay que calcular rentabilidad total, sostenibilidad del reparto, reinve",
+        "words":  3021
+    },
+    {
+        "file":  "euribor-hipoteca.html",
+        "title":  "Euríbor y hipoteca | Finanzas al Día",
+        "description":  "Guía práctica sobre euríbor y hipoteca: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "words":  4634
+    },
+    {
+        "file":  "exclusiones-seguro.html",
+        "title":  "Exclusiones del seguro: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre exclusiones del seguro: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "words":  3353
+    },
+    {
+        "file":  "fintech-finanzas.html",
+        "title":  "Fintech y finanzas digitales | Finanzas al Día",
+        "description":  "Qué incluye el término fintech, qué categorías existen y cómo evaluar proveedores, permisos y riesgos.",
+        "words":  3222
+    },
+    {
+        "file":  "fiscalidad-acciones.html",
+        "title":  "Fiscalidad de acciones en España | Finanzas al Día",
+        "description":  "Inversión y tributación deben organizarse por separado. La compra, venta, dividendos y operaciones corporativas pueden tener bases y declaraciones distinta",
+        "words":  3018
+    },
+    {
+        "file":  "fondo-emergencia-anual.html",
+        "title":  "Fondo de emergencia anual | Finanzas al Día",
+        "description":  "Cómo calcular y construir un fondo de emergencia anual según tus gastos reales, sin confundir reserva y inversión.",
+        "words":  4286
+    },
+    {
+        "file":  "fondo-emergencia.html",
+        "title":  "Fondo de emergencia | Finanzas al Día",
+        "description":  "Cómo calcular, construir y usar un fondo de emergencia sin confundirlo con una inversión.",
+        "words":  3079
+    },
+    {
+        "file":  "fondo-pension.html",
+        "title":  "Fondos de pensiones: guía completa | Finanzas al Día",
+        "description":  "Un fondo de pensiones agrupa aportaciones destinadas a complementar ingresos futuros. Tiene reglas fiscales y de rescate que deben revisarse antes de confu",
+        "words":  3156
+    },
+    {
+        "file":  "fondos-esg.html",
+        "title":  "Fondos ESG: criterios y límites | Finanzas al Día",
+        "description":  "Los fondos ESG integran factores ambientales, sociales y de gobernanza en el análisis o la selección. El término puede significar exclusiones, integración ",
+        "words":  3044
+    },
+    {
+        "file":  "fondos-inversion.html",
+        "title":  "Fondos de inversión: guía completa | Finanzas al Día",
+        "description":  "Los fondos de inversión reúnen aportaciones de distintos partícipes para invertir según una política definida. El precio de la participación cambia con el ",
+        "words":  3210
+    },
+    {
+        "file":  "franquicia-seguro.html",
+        "title":  "Franquicia de seguro: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre franquicia de seguro: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "words":  3390
+    },
+    {
+        "file":  "ganancias-patrimoniales.html",
+        "title":  "Ganancias patrimoniales | Finanzas al Día",
+        "description":  "Cómo calcular ganancias y pérdidas patrimoniales por ventas, transmisiones y otros hechos sujetables.",
+        "words":  3051
+    },
+    {
+        "file":  "gastos-compraventa.html",
+        "title":  "Gastos de compraventa | Finanzas al Día",
+        "description":  "Gu\u0026#237;a completa sobre gastos de compraventa en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "words":  5247
+    },
+    {
+        "file":  "gastos-hormiga.html",
+        "title":  "Gastos hormiga | Finanzas al Día",
+        "description":  "Identifica compras pequeñas repetidas, calcula su coste anual y decide cuáles merecen conservarse.",
+        "words":  4103
+    },
+    {
+        "file":  "gastos-vivienda.html",
+        "title":  "Gastos de vivienda | Finanzas al Día",
+        "description":  "Controla alquiler, hipoteca, suministros, comunidad y mantenimiento para conocer el coste real de vivir.",
+        "words":  4197
+    },
+    {
+        "file":  "hipoteca-comprar-vivienda.html",
+        "title":  "Hipoteca para comprar vivienda | Finanzas al Día",
+        "description":  "Guía práctica sobre hipoteca para comprar vivienda: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "words":  4578
+    },
+    {
+        "file":  "historial-crediticio.html",
+        "title":  "Historial crediticio | Finanzas al Día",
+        "description":  "Guía completa sobre historial crediticio: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "words":  6533
+    },
+    {
+        "file":  "horizonte-inversion.html",
+        "title":  "Horizonte de inversión | Finanzas al Día",
+        "description":  "El horizonte es el tiempo disponible hasta necesitar el capital. Condiciona liquidez y riesgo tolerable, pero no garantiza que un activo recupere su valor ",
+        "words":  3004
+    },
+    {
+        "file":  "iban-numero-cuenta.html",
+        "title":  "IBAN: número de cuenta | Finanzas al Día",
+        "description":  "Cómo leer un IBAN, comprobar sus dígitos y utilizarlo con seguridad en cobros y transferencias.",
+        "words":  3241
+    },
+    {
+        "file":  "impuestos-vivienda.html",
+        "title":  "Impuestos sobre vivienda | Finanzas al Día",
+        "description":  "Gu\u0026#237;a completa sobre impuestos sobre vivienda en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "words":  5291
+    },
+    {
+        "file":  "inflacion-ahorro.html",
+        "title":  "Inflación y ahorro: guía completa | Finanzas al Día",
+        "description":  "La inflación reduce el poder adquisitivo del dinero. Ahorrar con éxito exige que el objetivo, el plazo y la rentabilidad real sean compatibles con el aumen",
+        "words":  3148
+    },
+    {
+        "file":  "inflacion-real.html",
+        "title":  "Inflación real y poder adquisitivo | Finanzas al Día",
+        "description":  "La inflación real mide cuánta capacidad compra pierde el patrimonio después de considerar precios, impuestos y costes. Una rentabilidad nominal positiva pu",
+        "words":  3004
+    },
+    {
+        "file":  "interes-compuesto.html",
+        "title":  "Interés compuesto | Finanzas al Día",
+        "description":  "Explicación del interés compuesto con fórmulas, ejemplos y limitaciones reales.",
+        "words":  3067
+    },
+    {
+        "file":  "intereses-tarjeta.html",
+        "title":  "Intereses de tarjeta | Finanzas al Día",
+        "description":  "Guía completa sobre intereses de tarjeta: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "words":  6603
+    },
+    {
+        "file":  "jubilacion-planificacion.html",
+        "title":  "Planificación de la jubilación: guía completa | Finanzas al Día",
+        "description":  "Planificar la jubilación consiste en estimar gastos futuros, ingresos previsibles y brechas de ahorro, y llevarlas a un calendario realista que pueda revis",
+        "words":  3151
+    },
+    {
+        "file":  "leasing-financiacion.html",
+        "title":  "Leasing de financiación | Finanzas al Día",
+        "description":  "Guía práctica sobre leasing de financiación: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "words":  4533
+    },
+    {
+        "file":  "limite-credito-tarjeta.html",
+        "title":  "Límite de crédito de la tarjeta | Finanzas al Día",
+        "description":  "Guía completa sobre límite de crédito de tarjeta: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "words":  6804
+    },
+    {
+        "file":  "liquidez-financiera.html",
+        "title":  "Liquidez financiera | Finanzas al Día",
+        "description":  "La liquidez mide la rapidez y el coste con que un activo puede convertirse en efectivo. Tener patrimonio elevado no significa disponer de efectivo inmediat",
+        "words":  3203
+    },
+    {
+        "file":  "metas-ahorro.html",
+        "title":  "Metas de ahorro | Finanzas al Día",
+        "description":  "Convierte objetivos de ahorro en metas medibles con importe, plazo, prioridad y un plan mensual.",
+        "words":  4116
+    },
+    {
+        "file":  "metodo-sobres.html",
+        "title":  "Método de sobres | Finanzas al Día",
+        "description":  "Guía práctica para aplicar el método de sobres físicos o digitales y controlar los gastos variables.",
+        "words":  4182
+    },
+    {
+        "file":  "microprestamos-custodia.html",
+        "title":  "Micropréstamos y custodia | Finanzas al Día",
+        "description":  "Guía práctica sobre micropréstamos y custodia: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "words":  4604
+    },
+    {
+        "file":  "neobancos.html",
+        "title":  "Neobancos | Finanzas al Día",
+        "description":  "Qué son los neobancos, cómo se diferencia su modelo de una entidad tradicional y qué controles son esenciales.",
+        "words":  3137
+    },
+    {
+        "file":  "notaria-compraventa.html",
+        "title":  "Notar\u0026#237;a en compraventa | Finanzas al Día",
+        "description":  "Gu\u0026#237;a completa sobre notar\u0026#237;a en compraventa en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "words":  5230
+    },
+    {
+        "file":  "pago-minimo-tarjeta.html",
+        "title":  "Pago mínimo de tarjeta | Finanzas al Día",
+        "description":  "Guía completa sobre pago mínimo de tarjeta: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "words":  6701
+    },
+    {
+        "file":  "perfil-riesgo-inversor.html",
+        "title":  "Perfil de riesgo del inversor | Finanzas al Día",
+        "description":  "El perfil combina capacidad financiera, liquidez, conocimientos y tolerancia emocional. No es una etiqueta permanente ni una recomendación automática, sino",
+        "words":  3004
+    },
+    {
+        "file":  "plan-pensiones-fiscalidad.html",
+        "title":  "Plan de pensiones fiscalidad | Finanzas al Día",
+        "description":  "Entiende ventajas fiscales, límites, liquidez y fiscalidad al rescate de los planes de pensiones.",
+        "words":  3102
+    },
+    {
+        "file":  "plusvalia-municipal.html",
+        "title":  "Plusvalía municipal | Finanzas al Día",
+        "description":  "Cómo funciona el impuesto sobre el incremento de valor de terrenos urbanos y cómo revisar una liquidación.",
+        "words":  3183
+    },
+    {
+        "file":  "preaprobacion-credito.html",
+        "title":  "Preaprobación de crédito | Finanzas al Día",
+        "description":  "Guía completa sobre preaprobación de crédito: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "words":  6526
+    },
+    {
+        "file":  "prestamo-personal.html",
+        "title":  "Préstamo personal | Finanzas al Día",
+        "description":  "Guía práctica sobre préstamo personal: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "words":  4596
+    },
+    {
+        "file":  "presupuesto-50-30-20.html",
+        "title":  "Presupuesto 50/30/20 | Finanzas al Día",
+        "description":  "Cómo aplicar el método 50/30/20 a ingresos reales y ajustar sus porcentajes a tu situación.",
+        "words":  3141
+    },
+    {
+        "file":  "presupuesto-base-cero.html",
+        "title":  "Presupuesto base cero | Finanzas al Día",
+        "description":  "Cómo asignar cada euro de ingresos a gastos, ahorro o deuda con el método de presupuesto base cero.",
+        "words":  4191
+    },
+    {
+        "file":  "presupuesto-estudiante.html",
+        "title":  "Estudiantes: guía completa 2026 | Finanzas al Día",
+        "description":  "Controla matr\u0026#237;cula, transporte, vivienda, alimentaci\u0026#243;n y ingresos irregulares con un m\u0026#233;todo que funcione por semestres y becas.",
+        "words":  5275
+    },
+    {
+        "file":  "presupuesto-familiar.html",
+        "title":  "Presupuesto familiar: guía completa 2026 | Finanzas al Día",
+        "description":  "Crea un presupuesto familiar que ordene ingresos, gastos esenciales, ahorro y objetivos sin depender de estimaciones vagas.",
+        "words":  5331
+    },
+    {
+        "file":  "presupuesto-hijos.html",
+        "title":  "Hijos: guía completa 2026 | Finanzas al Día",
+        "description":  "Planifica alimentaci\u0026#243;n, educaci\u0026#243;n, salud, actividades y cuidados con una previsi\u0026#243;n flexible que evolucione con las etapas infantiles.",
+        "words":  5289
+    },
+    {
+        "file":  "presupuesto-jubilado.html",
+        "title":  "Jubilado: guía completa 2026 | Finanzas al Día",
+        "description":  "Adapta el presupuesto a la jubilaci\u0026#243;n integrando pensi\u0026#243;n, gastos m\u0026#233;dicos, vivienda, ocio y posibles variaciones fiscales.",
+        "words":  5307
+    },
+    {
+        "file":  "presupuesto-maternidad.html",
+        "title":  "Maternidad: guía completa 2026 | Finanzas al Día",
+        "description":  "Organiza ingresos, permisos, gastos de beb\u0026#233; y cambios laborales con un presupuesto que contemple previsiones y imprevistos.",
+        "words":  5297
+    },
+    {
+        "file":  "presupuesto-pareja.html",
+        "title":  "Pareja: guía completa 2026 | Finanzas al Día",
+        "description":  "Dise\u0026#241;a reglas transparentes para compartir vivienda, ingresos y objetivos sin confundir acuerdos personales con una unidad financiera autom\u0026#225;tica.",
+        "words":  5307
+    },
+    {
+        "file":  "presupuesto-primer-hogar.html",
+        "title":  "Primera casa: guía completa 2026 | Finanzas al Día",
+        "description":  "Estima el coste real de independizarte: alquiler o compra, dep\u0026#243;sito, mobiliario, suministros, impuestos y fondo para aver\u0026#237;as.",
+        "words":  5296
+    },
+    {
+        "file":  "presupuesto-separacion.html",
+        "title":  "Separaci\u0026#243;n: guía completa 2026 | Finanzas al Día",
+        "description":  "Reconstruye las finanzas tras una separaci\u0026#243;n, separa gastos individuales y familiares y evita acuerdos que queden sin respaldo econ\u0026#243;mico.",
+        "words":  5283
+    },
+    {
+        "file":  "presupuesto-supermercado.html",
+        "title":  "Presupuesto para el supermercado | Finanzas al Día",
+        "description":  "Planifica una compra equilibrada, compara precios unitarios y evita desperdiciar alimentos.",
+        "words":  4148
+    },
+    {
+        "file":  "prima-seguro.html",
+        "title":  "Prima de seguro: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre prima de seguro: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "words":  3429
+    },
+    {
+        "file":  "proteccion-identidad-financiera.html",
+        "title":  "Protección de identidad financiera | Finanzas al Día",
+        "description":  "Guía completa sobre protección de identidad financiera: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "words":  6645
+    },
+    {
+        "file":  "reclamacion-seguro.html",
+        "title":  "Reclamación al seguro: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre reclamación al seguro: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "words":  3444
+    },
+    {
+        "file":  "reforma-presupuesto.html",
+        "title":  "Reforma y presupuesto | Finanzas al Día",
+        "description":  "Gu\u0026#237;a completa sobre reforma y presupuesto en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "words":  5227
+    },
+    {
+        "file":  "registro-propiedad.html",
+        "title":  "Registro de la propiedad | Finanzas al Día",
+        "description":  "Gu\u0026#237;a completa sobre registro de la propiedad en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "words":  5209
+    },
+    {
+        "file":  "renta-extranjeros.html",
+        "title":  "Renta de extranjeros | Finanzas al Día",
+        "description":  "Residencia fiscal, obligación de declarar y diferencias entre contribuyente por obligación personal y real.",
+        "words":  3126
+    },
+    {
+        "file":  "retenciones-irpf.html",
+        "title":  "Retenciones del IRPF | Finanzas al Día",
+        "description":  "Cómo funcionan las retenciones del IRPF, cuándo revisar el porcentaje y cómo evitar ajustes al presentar la renta.",
+        "words":  3195
+    },
+    {
+        "file":  "reunificacion-deudas.html",
+        "title":  "Reunificación de deudas | Finanzas al Día",
+        "description":  "Guía práctica sobre reunificación de deudas: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "words":  4554
+    },
+    {
+        "file":  "riesgo-inversion.html",
+        "title":  "Riesgo en la inversión: guía completa | Finanzas al Día",
+        "description":  "El riesgo no significa solo que el valor pueda caer. También incluye inflación, liquidez, crédito, moneda, concentración y la posibilidad de vender en el p",
+        "words":  3213
+    },
+    {
+        "file":  "robo-advisors.html",
+        "title":  "Robo-advisors: cómo funcionan | Finanzas al Día",
+        "description":  "Un robo-advisor propone y administra una cartera digital a partir de objetivos, horizonte y tolerancia al riesgo. Automatiza tareas, pero no elimina la var",
+        "words":  3046
+    },
+    {
+        "file":  "salario-neto.html",
+        "title":  "Salario neto: guía completa 2026 | Finanzas al Día",
+        "description":  "Aprende a pasar del salario bruto al neto, interpretar tu n\u0026#243;mina y planificar el presupuesto con cobros realmente disponibles.",
+        "words":  5318
+    },
+    {
+        "file":  "scoring-crediticio.html",
+        "title":  "Scoring crediticio | Finanzas al Día",
+        "description":  "Guía completa sobre scoring crediticio: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "words":  6560
+    },
+    {
+        "file":  "seguro-coche.html",
+        "title":  "Seguro de coche: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre seguro de coche: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "words":  3431
+    },
+    {
+        "file":  "seguro-hogar.html",
+        "title":  "Seguro de hogar: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre seguro de hogar: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "words":  3410
+    },
+    {
+        "file":  "seguro-salud.html",
+        "title":  "Seguro de salud: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre seguro de salud: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "words":  3411
+    },
+    {
+        "file":  "seguro-viaje.html",
+        "title":  "Seguro de viaje: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre seguro de viaje: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "words":  3422
+    },
+    {
+        "file":  "seguro-vida.html",
+        "title":  "Seguro de vida: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre seguro de vida: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "words":  3398
+    },
+    {
+        "file":  "sucesiones-donaciones.html",
+        "title":  "Sucesiones y donaciones | Finanzas al Día",
+        "description":  "Diferencias tributarias entre herencias y donaciones, documentación imprescindible y plazos en España.",
+        "words":  3075
+    },
+    {
+        "file":  "suscripciones-revisar.html",
+        "title":  "Revisión de suscripciones | Finanzas al Día",
+        "description":  "Audita suscripciones digitales y servicios recurrentes para conservar solo los que aportan valor.",
+        "words":  4302
+    },
+    {
+        "file":  "tarjeta-credito-vs-debito.html",
+        "title":  "Tarjeta de crédito vs débito | Finanzas al Día",
+        "description":  "Diferencias reales entre tarjetas de crédito y débito, riesgos, pagos y uso responsable.",
+        "words":  3153
+    },
+    {
+        "file":  "tarjeta-revolving.html",
+        "title":  "Tarjeta revolving | Finanzas al Día",
+        "description":  "Guía práctica sobre tarjeta revolving: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "words":  4620
+    },
+    {
+        "file":  "tasacion-vivienda.html",
+        "title":  "Tasaci\u0026#243;n de vivienda | Finanzas al Día",
+        "description":  "Gu\u0026#237;a completa sobre tasaci\u0026#243;n de vivienda en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "words":  5242
+    },
+    {
+        "file":  "tin-tae-hipoteca.html",
+        "title":  "TIN y TAE en una hipoteca | Finanzas al Día",
+        "description":  "Guía práctica sobre tin y tae en una hipoteca: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "words":  4589
+    },
+    {
+        "file":  "transferencias-sepa.html",
+        "title":  "Transferencias SEPA | Finanzas al Día",
+        "description":  "Cómo funcionan las transferencias SEPA, qué plazos existen y cómo actuar ante errores o incidencias.",
+        "words":  3155
+    },
+    {
+        "file":  "transferencias.html",
+        "title":  "Transferencias | Finanzas al Día",
+        "description":  "Guía sobre transferencias nacionales y SEPA, costes, fechas y medidas de seguridad.",
+        "words":  3036
+    },
+    {
+        "file":  "uso-efectivo.html",
+        "title":  "Uso del efectivo | Finanzas al Día",
+        "description":  "Ventajas y límites del efectivo, cuándo es útil conservarlo y cómo manejarlo con seguridad y trazabilidad.",
+        "words":  3186
+    },
+    {
+        "file":  "vehiculo-electrico-fiscalidad.html",
+        "title":  "Vehículo eléctrico fiscalidad | Finanzas al Día",
+        "description":  "Incentivos fiscales y tributación del vehículo eléctrico para particulares, empresas y autónomos.",
+        "words":  3052
+    }
+]

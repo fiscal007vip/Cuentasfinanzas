@@ -1,0 +1,88 @@
+{
+  "lote": 3,
+  "total_articulos": 10,
+  "palabras_totales_aprox": 32804,
+  "estado": "completado",
+  "articulos": [
+    {
+      "lote": 3,
+      "titulo": "Depósito a plazo fijo",
+      "slug": "deposito-plazo-fijo",
+      "ruta": "articulos/deposito-plazo-fijo.html",
+      "palabras_aprox": 3357,
+      "estado": "completado"
+    },
+    {
+      "lote": 3,
+      "titulo": "Fondos de inversión",
+      "slug": "fondos-inversion",
+      "ruta": "articulos/fondos-inversion.html",
+      "palabras_aprox": 3311,
+      "estado": "completado"
+    },
+    {
+      "lote": 3,
+      "titulo": "Riesgo en la inversión",
+      "slug": "riesgo-inversion",
+      "ruta": "articulos/riesgo-inversion.html",
+      "palabras_aprox": 3317,
+      "estado": "completado"
+    },
+    {
+      "lote": 3,
+      "titulo": "Diversificación de cartera",
+      "slug": "diversificacion-cartera",
+      "ruta": "articulos/diversificacion-cartera.html",
+      "palabras_aprox": 3248,
+      "estado": "completado"
+    },
+    {
+      "lote": 3,
+      "titulo": "Compra periódica y ahorro",
+      "slug": "dca-ahorro",
+      "ruta": "articulos/dca-ahorro.html",
+      "palabras_aprox": 3285,
+      "estado": "completado"
+    },
+    {
+      "lote": 3,
+      "titulo": "Acciones para principiantes",
+      "slug": "acciones-principiantes",
+      "ruta": "articulos/acciones-principiantes.html",
+      "palabras_aprox": 3265,
+      "estado": "completado"
+    },
+    {
+      "lote": 3,
+      "titulo": "Bonos para principiantes",
+      "slug": "bonos-principiantes",
+      "ruta": "articulos/bonos-principiantes.html",
+      "palabras_aprox": 3258,
+      "estado": "completado"
+    },
+    {
+      "lote": 3,
+      "titulo": "Fondos de pensiones",
+      "slug": "fondo-pension",
+      "ruta": "articulos/fondo-pension.html",
+      "palabras_aprox": 3258,
+      "estado": "completado"
+    },
+    {
+      "lote": 3,
+      "titulo": "Planificación de la jubilación",
+      "slug": "jubilacion-planificacion",
+      "ruta": "articulos/jubilacion-planificacion.html",
+      "palabras_aprox": 3255,
+      "estado": "completado"
+    },
+    {
+      "lote": 3,
+      "titulo": "Inflación y ahorro",
+      "slug": "inflacion-ahorro",
+      "ruta": "articulos/inflacion-ahorro.html",
+      "palabras_aprox": 3250,
+      "estado": "completado"
+    }
+  ]
+}

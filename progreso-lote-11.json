@@ -1,0 +1,85 @@
+{
+  "lote": 11,
+  "articulos": [
+    {
+      "lote": 11,
+      "titulo": "Criptomonedas y riesgos",
+      "slug": "criptomonedas-riesgos",
+      "ruta": "articulos/criptomonedas-riesgos.html",
+      "palabras_aprox": 3145,
+      "estado": "completado"
+    },
+    {
+      "lote": 11,
+      "titulo": "Robo-advisors: cómo funcionan",
+      "slug": "robo-advisors",
+      "ruta": "articulos/robo-advisors.html",
+      "palabras_aprox": 3118,
+      "estado": "completado"
+    },
+    {
+      "lote": 11,
+      "titulo": "Crowdfunding de inversión",
+      "slug": "crowdfunding-inversion",
+      "ruta": "articulos/crowdfunding-inversion.html",
+      "palabras_aprox": 3087,
+      "estado": "completado"
+    },
+    {
+      "lote": 11,
+      "titulo": "Fondos ESG: criterios y límites",
+      "slug": "fondos-esg",
+      "ruta": "articulos/fondos-esg.html",
+      "palabras_aprox": 3128,
+      "estado": "completado"
+    },
+    {
+      "lote": 11,
+      "titulo": "Dividendos y rentabilidad",
+      "slug": "dividendos-rentabilidad",
+      "ruta": "articulos/dividendos-rentabilidad.html",
+      "palabras_aprox": 3102,
+      "estado": "completado"
+    },
+    {
+      "lote": 11,
+      "titulo": "Fiscalidad de acciones en España",
+      "slug": "fiscalidad-acciones",
+      "ruta": "articulos/fiscalidad-acciones.html",
+      "palabras_aprox": 3101,
+      "estado": "completado"
+    },
+    {
+      "lote": 11,
+      "titulo": "Inflación real y poder adquisitivo",
+      "slug": "inflacion-real",
+      "ruta": "articulos/inflacion-real.html",
+      "palabras_aprox": 3082,
+      "estado": "completado"
+    },
+    {
+      "lote": 11,
+      "titulo": "Liquidez financiera",
+      "slug": "liquidez-financiera",
+      "ruta": "articulos/liquidez-financiera.html",
+      "palabras_aprox": 3041,
+      "estado": "completado"
+    },
+    {
+      "lote": 11,
+      "titulo": "Horizonte de inversión",
+      "slug": "horizonte-inversion",
+      "ruta": "articulos/horizonte-inversion.html",
+      "palabras_aprox": 3080,
+      "estado": "completado"
+    },
+    {
+      "lote": 11,
+      "titulo": "Perfil de riesgo del inversor",
+      "slug": "perfil-riesgo-inversor",
+      "ruta": "articulos/perfil-riesgo-inversor.html",
+      "palabras_aprox": 3082,
+      "estado": "completado"
+    }
+  ]
+}

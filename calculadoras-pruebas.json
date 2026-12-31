@@ -1,0 +1,25 @@
+{
+  "estado": "pruebas-definidas",
+  "hipotesis": {
+    "interes_compuesto": "TIN nominal anual convertido a una tasa mensual uniforme. Es una aproximación educativa, no la promesa de una inversión real.",
+    "presupuesto": "La distribución 50/30/20 se aplica sobre ingresos netos mensuales.",
+    "prestamo": "La TAE anual se convierte a una tasa mensual efectiva equivalente: (1 + TAE)^(1/12) - 1."
+  },
+  "pruebas": [
+    {
+      "nombre": "Préstamo 12.000 EUR, 6% TAE, 48 meses",
+      "resultado_esperado": 280.95,
+      "tolerancia": 0.02
+    },
+    {
+      "nombre": "Préstamo 1.200 EUR, 0% interés, 12 meses",
+      "resultado_esperado": 100,
+      "tolerancia": 0.001
+    },
+    {
+      "nombre": "Interés compuesto 1.000 EUR inicial, 100 EUR mensual, 0%, 10 años",
+      "resultado_esperado": 13000,
+      "tolerancia": 0.01
+    }
+  ]
+}

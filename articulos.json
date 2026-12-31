@@ -1,0 +1,662 @@
+[
+    {
+        "title":  "Acciones para principiantes: guía completa",
+        "description":  "Comprar una acción significa adquirir una parte del capital de una sociedad cotizada. La titularidad ofrece participación en la empresa, pero el valor pued",
+        "category":  "Renta variable",
+        "url":  "articulos/acciones-principiantes.html"
+    },
+    {
+        "title":  "Ahorro fiscal",
+        "description":  "Principios generales de ahorro fiscal, diferencias entre tributar y eludir impuestos y ejemplos ilustrativos.",
+        "category":  "Fiscalidad",
+        "url":  "articulos/ahorro-fiscal.html"
+    },
+    {
+        "title":  "Ahorro progresivo",
+        "description":  "Aprende a aumentar el ahorro de forma gradual y sostenible sin comprometer tus gastos esenciales.",
+        "category":  "Ahorro",
+        "url":  "articulos/ahorro-progresivo.html"
+    },
+    {
+        "title":  "Ahorro en transporte",
+        "description":  "Compara opciones de desplazamiento y reduce el coste real de transporte sin olvidar tiempo y seguridad.",
+        "category":  "Gastos",
+        "url":  "articulos/ahorro-transporte.html"
+    },
+    {
+        "title":  "Alquiler de vivienda",
+        "description":  "Gu\u0026#237;a completa sobre alquiler de vivienda en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "category":  "Alquiler",
+        "url":  "articulos/alquiler-vivienda.html"
+    },
+    {
+        "title":  "Amortización de hipoteca",
+        "description":  "Guía práctica sobre amortización de hipoteca: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "category":  "Reducción de deuda",
+        "url":  "articulos/amortizacion-hipoteca.html"
+    },
+    {
+        "title":  "Anticipo de efectivo con tarjeta",
+        "description":  "Guía completa sobre anticipo de efectivo: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "category":  "Tarjetas",
+        "url":  "articulos/anticipo-efectivo-tarjeta.html"
+    },
+    {
+        "title":  "Aval de préstamo",
+        "description":  "Guía práctica sobre aval de préstamo: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "category":  "Garantías personales",
+        "url":  "articulos/aval-prestamo.html"
+    },
+    {
+        "title":  "Bonos para principiantes: guía completa",
+        "description":  "Un bono es un instrumento de deuda emitido por un Estado o una empresa. El inversor presta dinero y recibe devolución y pagos según el contrato, sujeto al ",
+        "category":  "Renta fija",
+        "url":  "articulos/bonos-principiantes.html"
+    },
+    {
+        "title":  "CIRBE e informes",
+        "description":  "Guía completa sobre informes CIRBE: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "category":  "Crédito",
+        "url":  "articulos/cirbe-informes.html"
+    },
+    {
+        "title":  "Comisiones bancarias",
+        "description":  "Cómo identificar comisiones bancarias, comprobar el contrato y reclamar posibles cargos.",
+        "category":  "Comisiones",
+        "url":  "articulos/comisiones-banca.html"
+    },
+    {
+        "title":  "Cómo actuar ante un impago",
+        "description":  "Guía completa sobre actuación ante impagos: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "category":  "Deudas",
+        "url":  "articulos/como-actuar-impago.html"
+    },
+    {
+        "title":  "Comparador de seguros: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre comparador de seguros: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "category":  "Seguros",
+        "url":  "articulos/comparador-seguros.html"
+    },
+    {
+        "title":  "Compraventa de vivienda",
+        "description":  "Gu\u0026#237;a completa sobre compraventa de vivienda en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "category":  "Adquisici\u0026#243;n",
+        "url":  "articulos/compraventa-vivienda.html"
+    },
+    {
+        "title":  "Comunidad de propietarios",
+        "description":  "Gu\u0026#237;a completa sobre comunidad de propietarios en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "category":  "Propiedad horizontal",
+        "url":  "articulos/comunidad-propietarios.html"
+    },
+    {
+        "title":  "Conciliación bancaria",
+        "description":  "Cómo conciliar extractos con contabilidad o presupuesto personal, localizar diferencias y conservar evidencia.",
+        "category":  "Gestión financiera",
+        "url":  "articulos/conciliacion-bancaria.html"
+    },
+    {
+        "title":  "Crédito responsable",
+        "description":  "Cómo evaluar cuota, TAE, plazo y capacidad de pago antes de contratar un crédito.",
+        "category":  "Crédito",
+        "url":  "articulos/credito-responsable.html"
+    },
+    {
+        "title":  "Criptomonedas y riesgos",
+        "description":  "Las criptomonedas son activos digitales negociados en mercados globales con funcionamiento casi continuo. Su precio puede variar con rapidez y su funcionam",
+        "category":  "Criptomonedas",
+        "url":  "articulos/criptomonedas-riesgos.html"
+    },
+    {
+        "title":  "Crowdfunding de inversión",
+        "description":  "El crowdfunding reúne a muchos inversores para financiar empresas o proyectos mediante préstamos, acciones o estructuras inmobiliarias. No equivale a un de",
+        "category":  "Financiación alternativa",
+        "url":  "articulos/crowdfunding-inversion.html"
+    },
+    {
+        "title":  "Cuenta básica bancaria",
+        "description":  "Cómo solicitar una cuenta básica, qué servicios debe incluir y cuándo se puede denegar o cancelar.",
+        "category":  "Cuentas bancarias",
+        "url":  "articulos/cuenta-basica-bancaria.html"
+    },
+    {
+        "title":  "Cuenta conjunta",
+        "description":  "Cómo funciona una cuenta conjunta, qué responsabilidades asumen los titulares y qué reglas conviene acordar.",
+        "category":  "Cuentas bancarias",
+        "url":  "articulos/cuenta-conjunta.html"
+    },
+    {
+        "title":  "Cuenta para menores",
+        "description":  "Guía sobre cuentas para menores: representación legal, límites, tarjetas, ahorro y protección de las familias.",
+        "category":  "Cuentas bancarias",
+        "url":  "articulos/cuenta-menores.html"
+    },
+    {
+        "title":  "Cuenta nómina",
+        "description":  "Qué incluye una cuenta nómina, qué requisitos hay que cumplir y cómo comprobar ingresos, comisiones y beneficios.",
+        "category":  "Cuentas bancarias",
+        "url":  "articulos/cuenta-nomina.html"
+    },
+    {
+        "title":  "Cuenta remunerada",
+        "description":  "Guía práctica para entender una cuenta remunerada, el cálculo del interés, impuestos y riesgos.",
+        "category":  "Cuentas bancarias",
+        "url":  "articulos/cuenta-remunerada.html"
+    },
+    {
+        "title":  "Cuentas sin comisiones",
+        "description":  "Cómo comparar cuentas bancarias sin comisiones, revisar la letra pequeña y calcular el coste real.",
+        "category":  "Cuentas bancarias",
+        "url":  "articulos/cuentas-sin-comisiones.html"
+    },
+    {
+        "title":  "Compra periódica y ahorro: guía completa",
+        "description":  "La compra periódica, conocida como DCA, consiste en invertir una cantidad fija a intervalos regulares. Reduce la necesidad de acertar el momento, aunque no",
+        "category":  "Educación financiera",
+        "url":  "articulos/dca-ahorro.html"
+    },
+    {
+        "title":  "Declaración de criptomonedas",
+        "description":  "Qué operaciones deben controlarse, cómo documentarlas y cuándo declarar criptomonedas en España.",
+        "category":  "Activos digitales",
+        "url":  "articulos/declaracion-criptomonedas.html"
+    },
+    {
+        "title":  "Declaración de la renta",
+        "description":  "Guía completa para preparar, presentar y revisar la declaración de la renta en España sin omisiones.",
+        "category":  "IRPF",
+        "url":  "articulos/declaracion-renta.html"
+    },
+    {
+        "title":  "Deducciones fiscales",
+        "description":  "Guía práctica para distinguir deducciones, reducciones y bonificaciones y comprobar las opciones aplicables.",
+        "category":  "Deducciones",
+        "url":  "articulos/deducciones-fiscales.html"
+    },
+    {
+        "title":  "Dep\u0026#243;sito de alquiler",
+        "description":  "Gu\u0026#237;a completa sobre dep\u0026#243;sito de alquiler en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "category":  "Fianza",
+        "url":  "articulos/deposito-alquiler.html"
+    },
+    {
+        "title":  "Depósito a plazo fijo: guía completa",
+        "description":  "Un depósito a plazo fijo permite saber de antemano el tipo que se aplicará durante un periodo determinado, a cambio de mantener inmovilizado el capital y a",
+        "category":  "Ahorro e inversión",
+        "url":  "articulos/deposito-plazo-fijo.html"
+    },
+    {
+        "title":  "Desempleo: guía completa 2026",
+        "description":  "Prepara un plan financiero para una p\u0026#233;rdida de empleo: calcula la reserva necesaria, prioriza gastos y solicita prestaciones sin retrasos.",
+        "category":  "Protecci\u0026#243;n",
+        "url":  "articulos/desempleo-ahorro.html"
+    },
+    {
+        "title":  "Diversificación de cartera: guía completa",
+        "description":  "Diversificar consiste en repartir el patrimonio entre activos y factores poco correlacionados para que una decisión o mercado no determine por completo el ",
+        "category":  "Inversión",
+        "url":  "articulos/diversificacion-cartera.html"
+    },
+    {
+        "title":  "Dividendos y rentabilidad",
+        "description":  "El dividendo es una distribución acordada por una sociedad. Para valorar una acción hay que calcular rentabilidad total, sostenibilidad del reparto, reinve",
+        "category":  "Renta variable",
+        "url":  "articulos/dividendos-rentabilidad.html"
+    },
+    {
+        "title":  "Euríbor y hipoteca",
+        "description":  "Guía práctica sobre euríbor y hipoteca: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "category":  "Tipos de interés",
+        "url":  "articulos/euribor-hipoteca.html"
+    },
+    {
+        "title":  "Exclusiones del seguro: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre exclusiones del seguro: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "category":  "Seguros",
+        "url":  "articulos/exclusiones-seguro.html"
+    },
+    {
+        "title":  "Fintech y finanzas digitales",
+        "description":  "Qué incluye el término fintech, qué categorías existen y cómo evaluar proveedores, permisos y riesgos.",
+        "category":  "Finanzas digitales",
+        "url":  "articulos/fintech-finanzas.html"
+    },
+    {
+        "title":  "Fiscalidad de acciones en España",
+        "description":  "Inversión y tributación deben organizarse por separado. La compra, venta, dividendos y operaciones corporativas pueden tener bases y declaraciones distinta",
+        "category":  "Fiscalidad",
+        "url":  "articulos/fiscalidad-acciones.html"
+    },
+    {
+        "title":  "Fondo de emergencia anual",
+        "description":  "Cómo calcular y construir un fondo de emergencia anual según tus gastos reales, sin confundir reserva y inversión.",
+        "category":  "Ahorro",
+        "url":  "articulos/fondo-emergencia-anual.html"
+    },
+    {
+        "title":  "Fondo de emergencia",
+        "description":  "Cómo calcular, construir y usar un fondo de emergencia sin confundirlo con una inversión.",
+        "category":  "Ahorro",
+        "url":  "articulos/fondo-emergencia.html"
+    },
+    {
+        "title":  "Fondos de pensiones: guía completa",
+        "description":  "Un fondo de pensiones agrupa aportaciones destinadas a complementar ingresos futuros. Tiene reglas fiscales y de rescate que deben revisarse antes de confu",
+        "category":  "Previsión",
+        "url":  "articulos/fondo-pension.html"
+    },
+    {
+        "title":  "Fondos ESG: criterios y límites",
+        "description":  "Los fondos ESG integran factores ambientales, sociales y de gobernanza en el análisis o la selección. El término puede significar exclusiones, integración ",
+        "category":  "Inversión responsable",
+        "url":  "articulos/fondos-esg.html"
+    },
+    {
+        "title":  "Fondos de inversión: guía completa",
+        "description":  "Los fondos de inversión reúnen aportaciones de distintos partícipes para invertir según una política definida. El precio de la participación cambia con el ",
+        "category":  "Inversión",
+        "url":  "articulos/fondos-inversion.html"
+    },
+    {
+        "title":  "Franquicia de seguro: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre franquicia de seguro: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "category":  "Seguros",
+        "url":  "articulos/franquicia-seguro.html"
+    },
+    {
+        "title":  "Ganancias patrimoniales",
+        "description":  "Cómo calcular ganancias y pérdidas patrimoniales por ventas, transmisiones y otros hechos sujetables.",
+        "category":  "Patrimonio",
+        "url":  "articulos/ganancias-patrimoniales.html"
+    },
+    {
+        "title":  "Gastos de compraventa",
+        "description":  "Gu\u0026#237;a completa sobre gastos de compraventa en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "category":  "Compraventa",
+        "url":  "articulos/gastos-compraventa.html"
+    },
+    {
+        "title":  "Gastos hormiga",
+        "description":  "Identifica compras pequeñas repetidas, calcula su coste anual y decide cuáles merecen conservarse.",
+        "category":  "Gastos",
+        "url":  "articulos/gastos-hormiga.html"
+    },
+    {
+        "title":  "Gastos de vivienda",
+        "description":  "Controla alquiler, hipoteca, suministros, comunidad y mantenimiento para conocer el coste real de vivir.",
+        "category":  "Vivienda",
+        "url":  "articulos/gastos-vivienda.html"
+    },
+    {
+        "title":  "Hipoteca para comprar vivienda",
+        "description":  "Guía práctica sobre hipoteca para comprar vivienda: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "category":  "Hipotecas",
+        "url":  "articulos/hipoteca-comprar-vivienda.html"
+    },
+    {
+        "title":  "Historial crediticio",
+        "description":  "Guía completa sobre historial crediticio: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "category":  "Crédito",
+        "url":  "articulos/historial-crediticio.html"
+    },
+    {
+        "title":  "Horizonte de inversión",
+        "description":  "El horizonte es el tiempo disponible hasta necesitar el capital. Condiciona liquidez y riesgo tolerable, pero no garantiza que un activo recupere su valor ",
+        "category":  "Planificación",
+        "url":  "articulos/horizonte-inversion.html"
+    },
+    {
+        "title":  "IBAN: número de cuenta",
+        "description":  "Cómo leer un IBAN, comprobar sus dígitos y utilizarlo con seguridad en cobros y transferencias.",
+        "category":  "Transferencias",
+        "url":  "articulos/iban-numero-cuenta.html"
+    },
+    {
+        "title":  "Impuestos sobre vivienda",
+        "description":  "Gu\u0026#237;a completa sobre impuestos sobre vivienda en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "category":  "Fiscalidad",
+        "url":  "articulos/impuestos-vivienda.html"
+    },
+    {
+        "title":  "Inflación y ahorro: guía completa",
+        "description":  "La inflación reduce el poder adquisitivo del dinero. Ahorrar con éxito exige que el objetivo, el plazo y la rentabilidad real sean compatibles con el aumen",
+        "category":  "Ahorro",
+        "url":  "articulos/inflacion-ahorro.html"
+    },
+    {
+        "title":  "Inflación real y poder adquisitivo",
+        "description":  "La inflación real mide cuánta capacidad compra pierde el patrimonio después de considerar precios, impuestos y costes. Una rentabilidad nominal positiva pu",
+        "category":  "Economía personal",
+        "url":  "articulos/inflacion-real.html"
+    },
+    {
+        "title":  "Interés compuesto",
+        "description":  "Explicación del interés compuesto con fórmulas, ejemplos y limitaciones reales.",
+        "category":  "Educación financiera",
+        "url":  "articulos/interes-compuesto.html"
+    },
+    {
+        "title":  "Intereses de tarjeta",
+        "description":  "Guía completa sobre intereses de tarjeta: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "category":  "Tarjetas",
+        "url":  "articulos/intereses-tarjeta.html"
+    },
+    {
+        "title":  "Planificación de la jubilación: guía completa",
+        "description":  "Planificar la jubilación consiste en estimar gastos futuros, ingresos previsibles y brechas de ahorro, y llevarlas a un calendario realista que pueda revis",
+        "category":  "Jubilación",
+        "url":  "articulos/jubilacion-planificacion.html"
+    },
+    {
+        "title":  "Leasing de financiación",
+        "description":  "Guía práctica sobre leasing de financiación: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "category":  "Financiación de bienes",
+        "url":  "articulos/leasing-financiacion.html"
+    },
+    {
+        "title":  "Límite de crédito de la tarjeta",
+        "description":  "Guía completa sobre límite de crédito de tarjeta: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "category":  "Tarjetas",
+        "url":  "articulos/limite-credito-tarjeta.html"
+    },
+    {
+        "title":  "Liquidez financiera",
+        "description":  "La liquidez mide la rapidez y el coste con que un activo puede convertirse en efectivo. Tener patrimonio elevado no significa disponer de efectivo inmediat",
+        "category":  "Gestión patrimonial",
+        "url":  "articulos/liquidez-financiera.html"
+    },
+    {
+        "title":  "Metas de ahorro",
+        "description":  "Convierte objetivos de ahorro en metas medibles con importe, plazo, prioridad y un plan mensual.",
+        "category":  "Ahorro",
+        "url":  "articulos/metas-ahorro.html"
+    },
+    {
+        "title":  "Método de sobres",
+        "description":  "Guía práctica para aplicar el método de sobres físicos o digitales y controlar los gastos variables.",
+        "category":  "Ahorro",
+        "url":  "articulos/metodo-sobres.html"
+    },
+    {
+        "title":  "Micropréstamos y custodia",
+        "description":  "Guía práctica sobre micropréstamos y custodia: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "category":  "Microcrédito",
+        "url":  "articulos/microprestamos-custodia.html"
+    },
+    {
+        "title":  "Neobancos",
+        "description":  "Qué son los neobancos, cómo se diferencia su modelo de una entidad tradicional y qué controles son esenciales.",
+        "category":  "Transformación bancaria",
+        "url":  "articulos/neobancos.html"
+    },
+    {
+        "title":  "Notar\u0026#237;a en compraventa",
+        "description":  "Gu\u0026#237;a completa sobre notar\u0026#237;a en compraventa en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "category":  "Escritura",
+        "url":  "articulos/notaria-compraventa.html"
+    },
+    {
+        "title":  "Pago mínimo de tarjeta",
+        "description":  "Guía completa sobre pago mínimo de tarjeta: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "category":  "Tarjetas",
+        "url":  "articulos/pago-minimo-tarjeta.html"
+    },
+    {
+        "title":  "Perfil de riesgo del inversor",
+        "description":  "El perfil combina capacidad financiera, liquidez, conocimientos y tolerancia emocional. No es una etiqueta permanente ni una recomendación automática, sino",
+        "category":  "Inversión",
+        "url":  "articulos/perfil-riesgo-inversor.html"
+    },
+    {
+        "title":  "Plan de pensiones fiscalidad",
+        "description":  "Entiende ventajas fiscales, límites, liquidez y fiscalidad al rescate de los planes de pensiones.",
+        "category":  "Ahorro para jubilación",
+        "url":  "articulos/plan-pensiones-fiscalidad.html"
+    },
+    {
+        "title":  "Plusvalía municipal",
+        "description":  "Cómo funciona el impuesto sobre el incremento de valor de terrenos urbanos y cómo revisar una liquidación.",
+        "category":  "Impuesto municipal",
+        "url":  "articulos/plusvalia-municipal.html"
+    },
+    {
+        "title":  "Preaprobación de crédito",
+        "description":  "Guía completa sobre preaprobación de crédito: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "category":  "Crédito",
+        "url":  "articulos/preaprobacion-credito.html"
+    },
+    {
+        "title":  "Préstamo personal",
+        "description":  "Guía práctica sobre préstamo personal: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "category":  "Crédito al consumo",
+        "url":  "articulos/prestamo-personal.html"
+    },
+    {
+        "title":  "Presupuesto 50/30/20",
+        "description":  "Cómo aplicar el método 50/30/20 a ingresos reales y ajustar sus porcentajes a tu situación.",
+        "category":  "Presupuesto",
+        "url":  "articulos/presupuesto-50-30-20.html"
+    },
+    {
+        "title":  "Presupuesto base cero",
+        "description":  "Cómo asignar cada euro de ingresos a gastos, ahorro o deuda con el método de presupuesto base cero.",
+        "category":  "Presupuesto",
+        "url":  "articulos/presupuesto-base-cero.html"
+    },
+    {
+        "title":  "Estudiantes: guía completa 2026",
+        "description":  "Controla matr\u0026#237;cula, transporte, vivienda, alimentaci\u0026#243;n y ingresos irregulares con un m\u0026#233;todo que funcione por semestres y becas.",
+        "category":  "Estudiantes",
+        "url":  "articulos/presupuesto-estudiante.html"
+    },
+    {
+        "title":  "Presupuesto familiar: guía completa 2026",
+        "description":  "Crea un presupuesto familiar que ordene ingresos, gastos esenciales, ahorro y objetivos sin depender de estimaciones vagas.",
+        "category":  "Presupuesto",
+        "url":  "articulos/presupuesto-familiar.html"
+    },
+    {
+        "title":  "Hijos: guía completa 2026",
+        "description":  "Planifica alimentaci\u0026#243;n, educaci\u0026#243;n, salud, actividades y cuidados con una previsi\u0026#243;n flexible que evolucione con las etapas infantiles.",
+        "category":  "Familia",
+        "url":  "articulos/presupuesto-hijos.html"
+    },
+    {
+        "title":  "Jubilado: guía completa 2026",
+        "description":  "Adapta el presupuesto a la jubilaci\u0026#243;n integrando pensi\u0026#243;n, gastos m\u0026#233;dicos, vivienda, ocio y posibles variaciones fiscales.",
+        "category":  "Jubilaci\u0026#243;n",
+        "url":  "articulos/presupuesto-jubilado.html"
+    },
+    {
+        "title":  "Maternidad: guía completa 2026",
+        "description":  "Organiza ingresos, permisos, gastos de beb\u0026#233; y cambios laborales con un presupuesto que contemple previsiones y imprevistos.",
+        "category":  "Maternidad",
+        "url":  "articulos/presupuesto-maternidad.html"
+    },
+    {
+        "title":  "Pareja: guía completa 2026",
+        "description":  "Dise\u0026#241;a reglas transparentes para compartir vivienda, ingresos y objetivos sin confundir acuerdos personales con una unidad financiera autom\u0026#225;tica.",
+        "category":  "Finanzas en pareja",
+        "url":  "articulos/presupuesto-pareja.html"
+    },
+    {
+        "title":  "Primera casa: guía completa 2026",
+        "description":  "Estima el coste real de independizarte: alquiler o compra, dep\u0026#243;sito, mobiliario, suministros, impuestos y fondo para aver\u0026#237;as.",
+        "category":  "Primera vivienda",
+        "url":  "articulos/presupuesto-primer-hogar.html"
+    },
+    {
+        "title":  "Separaci\u0026#243;n: guía completa 2026",
+        "description":  "Reconstruye las finanzas tras una separaci\u0026#243;n, separa gastos individuales y familiares y evita acuerdos que queden sin respaldo econ\u0026#243;mico.",
+        "category":  "Cambios familiares",
+        "url":  "articulos/presupuesto-separacion.html"
+    },
+    {
+        "title":  "Presupuesto para el supermercado",
+        "description":  "Planifica una compra equilibrada, compara precios unitarios y evita desperdiciar alimentos.",
+        "category":  "Consumo",
+        "url":  "articulos/presupuesto-supermercado.html"
+    },
+    {
+        "title":  "Prima de seguro: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre prima de seguro: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "category":  "Seguros",
+        "url":  "articulos/prima-seguro.html"
+    },
+    {
+        "title":  "Protección de identidad financiera",
+        "description":  "Guía completa sobre protección de identidad financiera: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "category":  "Seguridad",
+        "url":  "articulos/proteccion-identidad-financiera.html"
+    },
+    {
+        "title":  "Reclamación al seguro: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre reclamación al seguro: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "category":  "Seguros",
+        "url":  "articulos/reclamacion-seguro.html"
+    },
+    {
+        "title":  "Reforma y presupuesto",
+        "description":  "Gu\u0026#237;a completa sobre reforma y presupuesto en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "category":  "Reformas",
+        "url":  "articulos/reforma-presupuesto.html"
+    },
+    {
+        "title":  "Registro de la propiedad",
+        "description":  "Gu\u0026#237;a completa sobre registro de la propiedad en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "category":  "Inscripci\u0026#243;n",
+        "url":  "articulos/registro-propiedad.html"
+    },
+    {
+        "title":  "Renta de extranjeros",
+        "description":  "Residencia fiscal, obligación de declarar y diferencias entre contribuyente por obligación personal y real.",
+        "category":  "IRPF internacional",
+        "url":  "articulos/renta-extranjeros.html"
+    },
+    {
+        "title":  "Retenciones del IRPF",
+        "description":  "Cómo funcionan las retenciones del IRPF, cuándo revisar el porcentaje y cómo evitar ajustes al presentar la renta.",
+        "category":  "Retenciones",
+        "url":  "articulos/retenciones-irpf.html"
+    },
+    {
+        "title":  "Reunificación de deudas",
+        "description":  "Guía práctica sobre reunificación de deudas: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "category":  "Ordenación de deuda",
+        "url":  "articulos/reunificacion-deudas.html"
+    },
+    {
+        "title":  "Riesgo en la inversión: guía completa",
+        "description":  "El riesgo no significa solo que el valor pueda caer. También incluye inflación, liquidez, crédito, moneda, concentración y la posibilidad de vender en el p",
+        "category":  "Inversión",
+        "url":  "articulos/riesgo-inversion.html"
+    },
+    {
+        "title":  "Robo-advisors: cómo funcionan",
+        "description":  "Un robo-advisor propone y administra una cartera digital a partir de objetivos, horizonte y tolerancia al riesgo. Automatiza tareas, pero no elimina la var",
+        "category":  "Inversión digital",
+        "url":  "articulos/robo-advisors.html"
+    },
+    {
+        "title":  "Salario neto: guía completa 2026",
+        "description":  "Aprende a pasar del salario bruto al neto, interpretar tu n\u0026#243;mina y planificar el presupuesto con cobros realmente disponibles.",
+        "category":  "N\u0026#243;mina",
+        "url":  "articulos/salario-neto.html"
+    },
+    {
+        "title":  "Scoring crediticio",
+        "description":  "Guía completa sobre scoring crediticio: conceptos, riesgos, revisión, opciones y fuentes oficiales.",
+        "category":  "Crédito",
+        "url":  "articulos/scoring-crediticio.html"
+    },
+    {
+        "title":  "Seguro de coche: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre seguro de coche: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "category":  "Seguros",
+        "url":  "articulos/seguro-coche.html"
+    },
+    {
+        "title":  "Seguro de hogar: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre seguro de hogar: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "category":  "Seguros",
+        "url":  "articulos/seguro-hogar.html"
+    },
+    {
+        "title":  "Seguro de salud: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre seguro de salud: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "category":  "Seguros",
+        "url":  "articulos/seguro-salud.html"
+    },
+    {
+        "title":  "Seguro de viaje: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre seguro de viaje: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "category":  "Seguros",
+        "url":  "articulos/seguro-viaje.html"
+    },
+    {
+        "title":  "Seguro de vida: guía completa 2026 | Finanzas al Día",
+        "description":  "Guía completa sobre seguro de vida: coberturas, primas, exclusiones, ejemplos y reclamaciones.",
+        "category":  "Seguros",
+        "url":  "articulos/seguro-vida.html"
+    },
+    {
+        "title":  "Sucesiones y donaciones",
+        "description":  "Diferencias tributarias entre herencias y donaciones, documentación imprescindible y plazos en España.",
+        "category":  "Transmisiones",
+        "url":  "articulos/sucesiones-donaciones.html"
+    },
+    {
+        "title":  "Revisión de suscripciones",
+        "description":  "Audita suscripciones digitales y servicios recurrentes para conservar solo los que aportan valor.",
+        "category":  "Gastos",
+        "url":  "articulos/suscripciones-revisar.html"
+    },
+    {
+        "title":  "Tarjeta de crédito vs débito",
+        "description":  "Diferencias reales entre tarjetas de crédito y débito, riesgos, pagos y uso responsable.",
+        "category":  "Tarjetas",
+        "url":  "articulos/tarjeta-credito-vs-debito.html"
+    },
+    {
+        "title":  "Tarjeta revolving",
+        "description":  "Guía práctica sobre tarjeta revolving: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "category":  "Crédito revolving",
+        "url":  "articulos/tarjeta-revolving.html"
+    },
+    {
+        "title":  "Tasaci\u0026#243;n de vivienda",
+        "description":  "Gu\u0026#237;a completa sobre tasaci\u0026#243;n de vivienda en Espa\u0026#241;a: documentos, costes, riesgo, contrataci\u0026#243;n y fuentes oficiales.",
+        "category":  "Valoraci\u0026#243;n",
+        "url":  "articulos/tasacion-vivienda.html"
+    },
+    {
+        "title":  "TIN y TAE en una hipoteca",
+        "description":  "Guía práctica sobre tin y tae en una hipoteca: costes, riesgos, comparación, documentación y ejemplos numéricos propios.",
+        "category":  "Comparación",
+        "url":  "articulos/tin-tae-hipoteca.html"
+    },
+    {
+        "title":  "Transferencias SEPA",
+        "description":  "Cómo funcionan las transferencias SEPA, qué plazos existen y cómo actuar ante errores o incidencias.",
+        "category":  "Transferencias",
+        "url":  "articulos/transferencias-sepa.html"
+    },
+    {
+        "title":  "Transferencias",
+        "description":  "Guía sobre transferencias nacionales y SEPA, costes, fechas y medidas de seguridad.",
+        "category":  "Pagos",
+        "url":  "articulos/transferencias.html"
+    },
+    {
+        "title":  "Uso del efectivo",
+        "description":  "Ventajas y límites del efectivo, cuándo es útil conservarlo y cómo manejarlo con seguridad y trazabilidad.",
+        "category":  "Pagos y efectivo",
+        "url":  "articulos/uso-efectivo.html"
+    },
+    {
+        "title":  "Vehículo eléctrico fiscalidad",
+        "description":  "Incentivos fiscales y tributación del vehículo eléctrico para particulares, empresas y autónomos.",
+        "category":  "Movilidad",
+        "url":  "articulos/vehiculo-electrico-fiscalidad.html"
+    }
+]

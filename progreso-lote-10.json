@@ -1,0 +1,85 @@
+{
+    "lote":  10,
+    "articulos":  [
+                      {
+                          "lote":  10,
+                          "slug":  "presupuesto-familiar",
+                          "estado":  "completado",
+                          "palabras_aprox":  5465,
+                          "ruta":  "articulos/presupuesto-familiar.html",
+                          "titulo":  "Presupuesto familiar"
+                      },
+                      {
+                          "lote":  10,
+                          "slug":  "salario-neto",
+                          "estado":  "completado",
+                          "palabras_aprox":  5453,
+                          "ruta":  "articulos/salario-neto.html",
+                          "titulo":  "Salario neto"
+                      },
+                      {
+                          "lote":  10,
+                          "slug":  "desempleo-ahorro",
+                          "estado":  "completado",
+                          "palabras_aprox":  5444,
+                          "ruta":  "articulos/desempleo-ahorro.html",
+                          "titulo":  "Desempleo"
+                      },
+                      {
+                          "lote":  10,
+                          "slug":  "presupuesto-maternidad",
+                          "estado":  "completado",
+                          "palabras_aprox":  5432,
+                          "ruta":  "articulos/presupuesto-maternidad.html",
+                          "titulo":  "Maternidad"
+                      },
+                      {
+                          "lote":  10,
+                          "slug":  "presupuesto-separacion",
+                          "estado":  "completado",
+                          "palabras_aprox":  5418,
+                          "ruta":  "articulos/presupuesto-separacion.html",
+                          "titulo":  "Separación"
+                      },
+                      {
+                          "lote":  10,
+                          "slug":  "presupuesto-pareja",
+                          "estado":  "completado",
+                          "palabras_aprox":  5444,
+                          "ruta":  "articulos/presupuesto-pareja.html",
+                          "titulo":  "Pareja"
+                      },
+                      {
+                          "lote":  10,
+                          "slug":  "presupuesto-hijos",
+                          "estado":  "completado",
+                          "palabras_aprox":  5422,
+                          "ruta":  "articulos/presupuesto-hijos.html",
+                          "titulo":  "Hijos"
+                      },
+                      {
+                          "lote":  10,
+                          "slug":  "presupuesto-estudiante",
+                          "estado":  "completado",
+                          "palabras_aprox":  5410,
+                          "ruta":  "articulos/presupuesto-estudiante.html",
+                          "titulo":  "Estudiantes"
+                      },
+                      {
+                          "lote":  10,
+                          "slug":  "presupuesto-jubilado",
+                          "estado":  "completado",
+                          "palabras_aprox":  5442,
+                          "ruta":  "articulos/presupuesto-jubilado.html",
+                          "titulo":  "Jubilado"
+                      },
+                      {
+                          "lote":  10,
+                          "slug":  "presupuesto-primer-hogar",
+                          "estado":  "completado",
+                          "palabras_aprox":  5434,
+                          "ruta":  "articulos/presupuesto-primer-hogar.html",
+                          "titulo":  "Primera casa"
+                      }
+                  ]
+}

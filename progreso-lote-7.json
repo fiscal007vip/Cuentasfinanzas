@@ -1,0 +1,85 @@
+﻿{
+    "lote":  7,
+    "articulos":  [
+                      {
+                          "lote":  7,
+                          "titulo":  "Seguro de vida",
+                          "slug":  "seguro-vida",
+                          "ruta":  "articulos/seguro-vida.html",
+                          "palabras_aprox":  3378,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  7,
+                          "titulo":  "Seguro de hogar",
+                          "slug":  "seguro-hogar",
+                          "ruta":  "articulos/seguro-hogar.html",
+                          "palabras_aprox":  3381,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  7,
+                          "titulo":  "Seguro de salud",
+                          "slug":  "seguro-salud",
+                          "ruta":  "articulos/seguro-salud.html",
+                          "palabras_aprox":  3389,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  7,
+                          "titulo":  "Seguro de coche",
+                          "slug":  "seguro-coche",
+                          "ruta":  "articulos/seguro-coche.html",
+                          "palabras_aprox":  3407,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  7,
+                          "titulo":  "Seguro de viaje",
+                          "slug":  "seguro-viaje",
+                          "ruta":  "articulos/seguro-viaje.html",
+                          "palabras_aprox":  3391,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  7,
+                          "titulo":  "Franquicia de seguro",
+                          "slug":  "franquicia-seguro",
+                          "ruta":  "articulos/franquicia-seguro.html",
+                          "palabras_aprox":  3362,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  7,
+                          "titulo":  "Prima del seguro",
+                          "slug":  "prima-seguro",
+                          "ruta":  "articulos/prima-seguro.html",
+                          "palabras_aprox":  3410,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  7,
+                          "titulo":  "Exclusiones del seguro",
+                          "slug":  "exclusiones-seguro",
+                          "ruta":  "articulos/exclusiones-seguro.html",
+                          "palabras_aprox":  3321,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  7,
+                          "titulo":  "Reclamación al seguro",
+                          "slug":  "reclamacion-seguro",
+                          "ruta":  "articulos/reclamacion-seguro.html",
+                          "palabras_aprox":  3399,
+                          "estado":  "completado"
+                      },
+                      {
+                          "lote":  7,
+                          "titulo":  "Comparador de seguros",
+                          "slug":  "comparador-seguros",
+                          "ruta":  "articulos/comparador-seguros.html",
+                          "palabras_aprox":  3397,
+                          "estado":  "completado"
+                      }
+                  ]
+}
